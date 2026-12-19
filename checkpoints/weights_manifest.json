@@ -1,0 +1,21 @@
+{
+  "repository": "6xuanxuan6/Mask3D",
+  "release_tag": "pretrained-v1",
+  "origin": "Existing pretrained checkpoint files from the server; no new model training is claimed.",
+  "files": [
+    {
+      "path": "checkpoints/s3dis/scannet_pretrained/scannet_pretrained.ckpt",
+      "asset_name": "scannet_pretrained.ckpt",
+      "bytes": 158709783,
+      "sha256": "0bb651672d1a249e15251f8b0b3685ff5db095ec8d442fae67e2647c5508c77c",
+      "download_url": "https://github.com/6xuanxuan6/Mask3D/releases/download/pretrained-v1/scannet_pretrained.ckpt"
+    },
+    {
+      "path": "checkpoints/scannet200/scannet200_val.ckpt",
+      "asset_name": "scannet200_val.ckpt",
+      "bytes": 158873495,
+      "sha256": "6a0c4347616a27348bed32ff1ae225cab0087e0a0148f36d1023ca2d46f82534",
+      "download_url": "https://github.com/6xuanxuan6/Mask3D/releases/download/pretrained-v1/scannet200_val.ckpt"
+    }
+  ]
+}
